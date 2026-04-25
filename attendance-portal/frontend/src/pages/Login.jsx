@@ -1,6 +1,7 @@
 // src/pages/Login.jsx
 import { useState } from "react";
 import api from "../api";
+import "./Login.css";
 
 export default function Login() {
   const [email, setEmail] = useState("");
@@ -13,10 +14,14 @@ export default function Login() {
   };
 
   return (
-    <div>
+    <div className="login">
       <h2>Login</h2>
       <input onChange={(e) => setEmail(e.target.value)} placeholder="Email" />
-      <input type="password" onChange={(e) => setPassword(e.target.value)} />
+      <input
+        type="password"
+        onChange={(e) => setPassword(e.target.value)}
+        placeholder="Password"
+      />
       <button onClick={login}>Login</button>
     </div>
   );

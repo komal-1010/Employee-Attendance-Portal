@@ -5,7 +5,7 @@ const cors = require("cors");
 const { sequelize } = require("./models");
 
 const app = express();
-app.use(cors());
+app.use(cors({ origin: ["https://attendance-portal-a45e7.web.app", "https://attendance-portal-260017-bdc1b.web.app"] }));
 app.use(express.json());
 
 app.use("/api/auth", require("./routes/auth"));

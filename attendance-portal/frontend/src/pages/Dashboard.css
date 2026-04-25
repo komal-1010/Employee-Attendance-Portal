@@ -1,0 +1,23 @@
+/* src/pages/Dashboard.css */
+.dashboard {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.dashboard h2 {
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dashboard button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}

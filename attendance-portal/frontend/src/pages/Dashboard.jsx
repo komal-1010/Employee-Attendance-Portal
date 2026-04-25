@@ -1,5 +1,6 @@
 // src/pages/Dashboard.jsx
 import api from "../api";
+import "./Dashboard.css";
 
 export default function Dashboard() {
   const checkIn = async () => {
@@ -13,10 +14,12 @@ export default function Dashboard() {
   };
 
   return (
-    <div>
+    <div className="dashboard">
       <h2>Dashboard</h2>
-      <button onClick={checkIn}>Check In</button>
-      <button onClick={checkOut}>Check Out</button>
+      <div className="buttons">
+        <button onClick={checkIn}>Check In</button>
+        <button onClick={checkOut}>Check Out</button>
+      </div>
     </div>
   );
 }
